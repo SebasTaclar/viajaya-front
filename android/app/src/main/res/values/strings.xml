@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">somosviajaya</string>
+    <string name="title_activity_main">somosviajaya</string>
+    <string name="package_name">viajaya.frontend</string>
+    <string name="custom_url_scheme">viajaya.frontend</string>
+</resources>
