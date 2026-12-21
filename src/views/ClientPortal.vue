@@ -3120,12 +3120,16 @@ async function reloadData() {
 @media (max-width: 760px) {
   .recarga-panel-grid { grid-template-columns: 1fr; gap: 24px; }
   .recarga-side {
+    order: 2;
     padding-right: 0;
-    padding-bottom: 24px;
     border-right: 0;
+  }
+  .saldo-side {
+    order: 1;
+    min-height: 150px;
+    padding-bottom: 24px;
     border-bottom: 1px solid rgba(159, 232, 243, 0.2);
   }
-  .saldo-side { min-height: 150px; }
 }
 
 /* ===== USERS TABLE ===== */
